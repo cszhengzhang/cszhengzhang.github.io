@@ -1,37 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-US">
-<script id="allow-copy_script">
-(function agent() {
-let unlock = false
-document.addEventListener('allow_copy', (event) => {
-unlock = event.detail.unlock
-})
 
-const copyEvents = [
-'copy',
-'cut',
-'contextmenu',
-'selectstart',
-'mousedown',
-'mouseup',
-'mousemove',
-'keydown',
-'keypress',
-'keyup',
-]
-const rejectOtherHandlers = (e) => {
-if (unlock) {
-  e.stopPropagation()
-  if (e.stopImmediatePropagation) e.stopImmediatePropagation()
-}
-}
-copyEvents.forEach((evt) => {
-document.documentElement.addEventListener(evt, rejectOtherHandlers, {
-  capture: true,
-})
-})
-})()
-</script>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
@@ -141,7 +110,7 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 	He was also named a ScholarGPS Global Top 0.05% Highly Ranked Scholar (2025-). He is a Senior Member of ACM/IEEE/CIE/CCF and a Fellow of the IET.
 </p>
 
-<div id="Research Interests"></div>
+<div id="ResearchInterests"></div>
     <p style="margin-bottom: 15px"><font size = "4.5" face = "Verdana" color="00008B"><b>Research Interests</b></font></p>
 <ul>
 	<li> Efficient Foundation Models, LLMs, VLMs, PEFT, CoT, Compression</li>
@@ -189,7 +158,7 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 		<li style="margin-bottom: 10px">张永兵, 张健, 张正, 王鸿鹏, 计算病理学, 清华大学出版社, ISBN: 978-7-895-11408-1, 2025. (研究生教材)</li>
 	</ol>
 	
-	<br><b><font color="#660000">Journal Paper</font></b></br>
+	<br><b><font color="#660000">Journal Paper</font></b><br>
 	<ol class="work-list" reversed>
 		<li style="margin-bottom: 10px">W. Meng, Y. Luo, L. Huo, Y. Li , Z. Zhang<sup>&#9993</sup>, H. T. Shen, PolaFormer++: Polarity-Aware Linear Attention with Channel-wise Spikiness,
 			<i>IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>)</i>, 48(11): 15412-15426, <b>2026</b>. [<a href="https://ieeexplore.ieee.org/abstract/document/11657470" target="_blank">Link</a>][<a href="https://github.com/ZacharyMeng/PolaFormerPP" target="_blank">Code</a>]</li>
@@ -212,7 +181,7 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 		<li style="margin-bottom: 10px">X. Yuan, Z. Zhang<sup>&#9993</sup>, X. Wang, L. Wu, Semantic-Aware Adversarial Training for Reliable Deep Hashing Retrieval, 
 			<i>IEEE Transactions on Information Forensics and Security (<b>TIFS</b>)</i>, 18: 4681-4694, <b>2023</b>. [<a href="https://ieeexplore.ieee.org/document/10189878" target="_blank">Link</a>][<a href="https://github.com/xandery-geek/SAAT" target="_blank">Code</a>]</li>
 	</ol> 
-	<br><b><font color="#660000">Conference Paper</font></b></br>
+	<br><b><font color="#660000">Conference Paper</font></b><br>
 	<ol class="work-list" reversed>
 		<li style="margin-bottom: 10px">W. Meng, L. Huo, Y. Luo, J. Guan, J. Zhang, Y. Li<sup>&#9993</sup>, Z. Zhang<sup>&#9993</sup>, STILL: Selecting Tokens for Intra-Layer Hybrid Attention to Linearize LLMs, 
 			in Proc. of <i>The Fortieth Annual Conference on Neural Information Processing Systems (<b>NeurIPS</b>)</i>, <b>2026</b>. [<a href="https://arxiv.org/abs/2602.02180" target="_blank">Paper</a>][<a href="https://github.com/ZacharyMeng/STILL" target="_blank">Code</a>] </li>
@@ -238,9 +207,9 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 		</ol>
 </div>
 
-<div id="Professional"></div></br>
+<div id="Professional"></div><br>
 	<p style="margin-bottom: 15px"><font size = "4.5" face = "Verdana" color="00008B"><b>Professional Activities</b></font></p>
-	<b><font color="#660000">Journal Editorial Board Membership</font></b></br>
+	<b><font color="#660000">Journal Editorial Board Membership</font></b><br>
 	<ul class="work-list">
 		<li><b>Senior Area Editor</b>: IEEE Trans. on Information Forensics & Security (TIFS)</li>
 		<li><b>Senior Editor</b>: Information Sciences (INS)</li>
@@ -250,7 +219,7 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 		<li><b>Guest Editors</b>: IEEE JBHI (2025--2026), IEEE JBHI (2023--2024), Information Sciences (2024--2025), Information Fusion (2023--2024), IEEE JBHI (2020--2022), IP&M (2021--2022), IP&M (2020--2021).</li>
 	</ul>
 
-	<br><b><font color="#660000">Conference Technical Program Committee</font></b></br>
+	<br><b><font color="#660000">Conference Technical Program Committee</font></b><br>
 	<ul class="work-list">
 	<li><b>Organizing Committee</b>: TPC Chair for MAI 2027; TPC Chair for ICEAAI 2027; TPC Chair for AIMLM 2026; 
 		Tutorial Chair and PhD School Chair for ADMA <a href="https://adma2023.uqcloud.net/index.html"  target="_blank">2023</a>; Organization Chair for VCC 2023; 
@@ -265,13 +234,13 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 	<li><b>Recognition</b>: ECCV'20 (Outstanding Reviewer Award), ECAI'23 (Early Bird Award). </li>
 	</ul>
 
-	<br><b><font color="#660000">Journal Reviewer</font></b> (30+ IEEE/ACM Trans.): </br>
+	<br><b><font color="#660000">Journal Reviewer</font></b> (30+ IEEE/ACM Trans.): <br>
       <ul class="work-list">
 	      <li><b>Reviewer</b>: IEEE TPAMI, IJCV, IEEE TIP, TKDE, TIFS, TSC, TNNLS, TMM, TSP, TMI, TAC, TCYB, TSMCA, TCCN, TCSVT, TII, TASLP, TIM, THMS, TBME, TITS, TCBB, TBD, TETCI, ACM CSUR, ToIT, TOMM, TKDD, TWEB, TMLR. </li>
 	      <li><b>Recognition</b>: IEEE TMI (Distinguished Reviewer), IEEE TNNLS (Outstanding Reviewer), Elsevier IPM (Outstanding Reviewer).
        </ul> 
 
-      <div id="Group"></div></br>
+      <div id="Group"></div><br>
 	<p style="margin-bottom: 15px"><font size = "4.5" face = "Verdana" color="00008B"><b>Team</b></font> (<a href="https://cszhengzhang.cn/SMULL" target="_blank"><b><font color="ad2e24">S</font><font color="#FBBC05">M</font><font color="#4285F4">U</font><font color="#34A853">L</font><font color="#EA4335">L</font></b> <b>Lab</b></a>)</p>
 	<b>Current:</b>
 	<ul>
@@ -296,7 +265,7 @@ I can supervise Ph.D. students affiliated with the Harbin Institute of Technolog
 		<li><a href="https://scholar.google.com/citations?user=_waDvFgAAAAJ&hl=zh-CN" target="_blank">Liangyu Huo</a> (MS, 2024-2027)</li>
 		<li>Yubo Cui (MS, 2024-2027)</li>
 	</ul>
-	<b>Alumni</b> (2019- )</br>
+	<b>Alumni</b> (2019- )<br>
 	<ul>
 		<li>Yishu Liu (PhD with Prof. Lu, 2022-2026): Postdoc@PolyU </li>
 		<li><a href="https://github.com/xiaomi1024" target="_blank">Mixiao Hou</a> (PhD with Prof. Lu, 2019-2024): Researcher@Second Academy of Astronautics</li>
